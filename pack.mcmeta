@@ -1,12 +1,12 @@
 {
     "pack": {
-        "pack_format": 48,
+        "pack_format": 64,
         "description": "Full Bright with one command: /trigger night_vision_command. By ThijquintNL.",
         "supported_formats": {
-            "min_inclusive": 48,
+            "min_inclusive": 64,
             "max_inclusive": 9999
         },
-        "min_format": 48,
+        "min_format": 64,
         "max_format": 9999
     }
 }
